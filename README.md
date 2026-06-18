@@ -46,7 +46,8 @@ A simple and beginner-friendly To-Do List application built using HTML, CSS, and
 
 ## 📸 Screenshot
 
-(Add a screenshot here)
+<img width="525" height="496" alt="image" src="https://github.com/user-attachments/assets/2db537c0-8b4d-4edd-8493-461af7663e95" />
+
 
 ## 🎯 Future Improvements
 
